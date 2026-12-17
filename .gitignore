@@ -1,0 +1,15 @@
+# Titkos konfigurációk
+.env
+.env.*
+!.env.example
+secrets.h
+secrets.*
+!secrets.example.h
+
+# Kulcsok
+*.pem
+*.key
+
+# Ideiglenes fájlok
+.vscode/
+.pio/
